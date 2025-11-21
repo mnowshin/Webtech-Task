@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Task 08 </title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: white;
+            padding: 20px;
+        }
+
+        h1 { margin: 30px 0 50px; }
+
+        
+        .box {
+            width: 300px;
+            height: 200px;
+            border: 5px solid black;
+            padding: 15px;
+            margin: 30px auto;
+            display: inline-block;
+            background-color: white;
+            text-align: left;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        
+        p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Overflow Behaviour</h1>
+
+    
+    <div class="box" style="overflow: visible;">
+        <strong>1. overflow: visible:This text is very long and will go outside the box.</strong><br>
+        <p>.The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.Youre testing overflow behavior for a text widget. The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.Youre testing overflow behavior for a text widget. The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box</p>
+        
+    </div>
+
+   
+    <div class="box" style="overflow: hidden;">
+        <strong>2. overflow: hidden:This text is very long but extra content is completely hidden.</strong><br>
+        <p> The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.Youre testing overflow behavior for a text widget. The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.Youre testing overflow behavior for a text widget. </p>
+       
+    </div>
+
+    
+    <div class="box" style="overflow: scroll;">
+        <strong>3. overflow: scroll:>This text has scrollbars always visible </strong><br>
+        <p>Youre testing overflow behavior for a text widget. The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.Youre testing overflow behavior for a text widget. The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.</p>
+       
+    </div>
+
+    
+    <div class="box" style="overflow: auto;">
+        <strong>4. overflow: auto: Scrollbar appears only when needed.</strong><br>
+        <p>Youre testing overflow behavior for a text widget. The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.Youre testing overflow behavior for a text widget. The goal is to see how different overflow settings affect content that doesnt fit inside a fixed box.</p>
+       
+    </div>
+
+</body>
+</html>
